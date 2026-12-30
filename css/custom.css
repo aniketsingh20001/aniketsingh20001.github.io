@@ -1,0 +1,63 @@
+/* Aniket's changes on top of the template's style.css */
+body { color: #b3b3b3; overflow-x: hidden; }
+
+.ftco-navbar-light .navbar-toggler,
+.ftco-navbar-light.scrolled .navbar-toggler { color: #fff !important; }
+
+/* Home */
+.hero-picture { height: 750px; display: flex; align-items: center; justify-content: flex-end; padding-top: 50px; }
+.hero-picture img { height: 580px; border-radius: 14px; }
+.slider-text .btn { margin: 0 4px 8px 0; }
+#typing-animation { font-size: 28px; font-weight: 700; color: #fff; min-height: 48px; }
+#typing-animation::after { content: "|"; color: #ffbd39; font-weight: 400; margin-left: 2px; }
+.owl-carousel.home-slider .slider-item .slider-text p { font-size: 16px; }
+
+/* About */
+.profile-facts p { margin-bottom: 6px; }
+.profile-facts strong { color: #fff; font-weight: 600; }
+.skills-title { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+.skill-group { margin-bottom: 18px; }
+.skill-group h4 { font-size: 15px; color: #ffbd39; font-weight: 600; margin-bottom: 8px; }
+.skill-group span {
+  display: inline-block; margin: 0 6px 8px 0; padding: 4px 12px; border-radius: 4px;
+  background: rgba(255, 255, 255, .1); color: #fff; font-size: 14px;
+}
+
+/* Resume */
+.block-title { font-size: 28px; font-weight: 700; margin-bottom: 24px; padding-bottom: 8px; border-bottom: 2px solid #ffbd39; display: inline-block; }
+.resume-wrap ul { padding-left: 18px; margin-bottom: 0; }
+.resume-wrap li { margin-bottom: 8px; }
+.resume-wrap .position { color: #d0d0d0; }
+
+/* Projects */
+.blog-entry { width: 100%; }
+.blog-entry .text .heading { color: #fff; margin-bottom: 8px; }
+.blog-entry .text p { margin-bottom: 8px; }
+.blog-entry .text .tools { color: #ffbd39; font-size: 14px; }
+.project-picture { width: 100%; height: auto; display: block; border-radius: 5px; transition: transform .3s ease-out; }
+.project-picture:hover { transform: scale(1.03); }
+
+/* Numbers and email band */
+.ftco-counter .block-18 { height: 100%; }
+.talk-band { background: #191919; margin-top: 60px; padding: 80px 0; }
+.talk-band h2 { font-size: 40px; font-weight: 900; }
+.talk-band h2 span { color: #ffbd39; }
+
+.ftco-footer { padding: 4em 0; }
+.ftco-footer a { text-decoration: underline; }
+
+a:focus-visible, button:focus-visible { outline: 2px solid #ffbd39 !important; outline-offset: 3px; }
+
+@media (max-width: 991.98px) {
+  .hero-picture { display: none; }
+  .owl-carousel.home-slider, .owl-carousel.home-slider .slider-item,
+  .owl-carousel.home-slider .slider-item .slider-text { height: 620px; }
+}
+@media (max-width: 575.98px) {
+  #typing-animation { font-size: 22px; }
+  .owl-carousel.home-slider .slider-item .slider-text h2 { font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ftco-animate { opacity: 1; visibility: visible; animation: none !important; }
+  .project-picture { transition: none; }
+}
